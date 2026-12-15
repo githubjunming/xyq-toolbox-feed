@@ -1,0 +1,28 @@
+{
+  "appId": "com.xinghe.xyqtoolbox2",
+  "channel": "stable",
+  "updatedAt": "2026-12-15T14:34:15.093Z",
+  "latest": {
+    "version": "0.1.3",
+    "edition": "standard",
+    "channel": "stable",
+    "releasedAt": "2026-12-15T14:34:15.094Z",
+    "mandatory": false,
+    "notes": [
+      "更新到 v0.1.3"
+    ],
+    "layers": {
+      "asar": {
+        "format": "asar",
+        "urls": [
+          "https://githubjunming.github.io/xyq-toolbox-feed/feed/v2/stable/pkg/v0.1.3-asar.asar",
+          "https://cdn.jsdelivr.net/gh/githubjunming/xyq-toolbox-feed@main/feed/v2/stable/pkg/v0.1.3-asar.asar",
+          "https://raw.githubusercontent.com/githubjunming/xyq-toolbox-feed/main/feed/v2/stable/pkg/v0.1.3-asar.asar"
+        ],
+        "size": 4184278,
+        "sha256": "e7e326c18078c26ba85bb7e34b2584456f059fb6be67c0e080c2d2998604ca2e"
+      }
+    }
+  },
+  "history": []
+}
