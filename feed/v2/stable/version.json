@@ -1,26 +1,31 @@
 {
   "appId": "com.xinghe.xyqtoolbox2",
   "channel": "stable",
-  "updatedAt": "2026-12-15T14:34:15.093Z",
+  "updatedAt": "2026-12-17T13:59:41.727Z",
   "latest": {
-    "version": "0.1.3",
+    "version": "0.2.0",
     "edition": "standard",
     "channel": "stable",
-    "releasedAt": "2026-12-15T14:34:15.094Z",
+    "releasedAt": "2026-12-17T13:59:41.728Z",
     "mandatory": false,
     "notes": [
-      "更新到 v0.1.3"
+      "v0.2.0 更新内容",
+      "1. 列表搜索支持拼音全拼与首字母检索（如输入 tfz 快速找到天覆阵）",
+      "2. 代码保护升级：主进程字节码化+界面代码混淆，更安全",
+      "3. 更新面板精简：隐藏更新源，只显示当前版本与更新状态，启动自动检查",
+      "4. 修复更新面板当前版本号显示不出来的问题",
+      "5. 修复应用图标文字翻转的问题"
     ],
     "layers": {
       "asar": {
         "format": "asar",
         "urls": [
-          "https://githubjunming.github.io/xyq-toolbox-feed/feed/v2/stable/pkg/v0.1.3-asar.asar",
-          "https://cdn.jsdelivr.net/gh/githubjunming/xyq-toolbox-feed@main/feed/v2/stable/pkg/v0.1.3-asar.asar",
-          "https://raw.githubusercontent.com/githubjunming/xyq-toolbox-feed/main/feed/v2/stable/pkg/v0.1.3-asar.asar"
+          "https://githubjunming.github.io/xyq-toolbox-feed/feed/v2/stable/pkg/v0.2.0-asar.asar",
+          "https://cdn.jsdelivr.net/gh/githubjunming/xyq-toolbox-feed@main/feed/v2/stable/pkg/v0.2.0-asar.asar",
+          "https://raw.githubusercontent.com/githubjunming/xyq-toolbox-feed/main/feed/v2/stable/pkg/v0.2.0-asar.asar"
         ],
-        "size": 4184278,
-        "sha256": "e7e326c18078c26ba85bb7e34b2584456f059fb6be67c0e080c2d2998604ca2e"
+        "size": 4425265,
+        "sha256": "188ed6b53c5a8c4d50a4e07b962f9d09d29628a111ee17fa25e5b2c07084c357"
       }
     }
   },
