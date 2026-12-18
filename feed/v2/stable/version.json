@@ -1,12 +1,12 @@
 {
   "appId": "com.xinghe.xyqtoolbox2",
   "channel": "stable",
-  "updatedAt": "2026-12-17T13:59:41.727Z",
+  "updatedAt": "2026-12-18T09:31:54.811Z",
   "latest": {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "edition": "standard",
     "channel": "stable",
-    "releasedAt": "2026-12-17T13:59:41.728Z",
+    "releasedAt": "2026-12-18T09:31:54.812Z",
     "mandatory": false,
     "notes": [
       "v0.2.0 更新内容",
@@ -20,12 +20,12 @@
       "asar": {
         "format": "asar",
         "urls": [
-          "https://githubjunming.github.io/xyq-toolbox-feed/feed/v2/stable/pkg/v0.2.0-asar.asar",
-          "https://cdn.jsdelivr.net/gh/githubjunming/xyq-toolbox-feed@main/feed/v2/stable/pkg/v0.2.0-asar.asar",
-          "https://raw.githubusercontent.com/githubjunming/xyq-toolbox-feed/main/feed/v2/stable/pkg/v0.2.0-asar.asar"
+          "https://githubjunming.github.io/xyq-toolbox-feed/feed/v2/stable/pkg/v0.2.1-asar.asar",
+          "https://cdn.jsdelivr.net/gh/githubjunming/xyq-toolbox-feed@main/feed/v2/stable/pkg/v0.2.1-asar.asar",
+          "https://raw.githubusercontent.com/githubjunming/xyq-toolbox-feed/main/feed/v2/stable/pkg/v0.2.1-asar.asar"
         ],
-        "size": 4425265,
-        "sha256": "188ed6b53c5a8c4d50a4e07b962f9d09d29628a111ee17fa25e5b2c07084c357"
+        "size": 4781927,
+        "sha256": "66db4affec4cae1c017ce825f0a9adde698d872d2e778dde2370c1f26a1d5fee"
       }
     }
   },
