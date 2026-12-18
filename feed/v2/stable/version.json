@@ -1,20 +1,18 @@
 {
   "appId": "com.xinghe.xyqtoolbox2",
   "channel": "stable",
-  "updatedAt": "2026-12-18T09:31:54.811Z",
+  "updatedAt": "2026-12-18T09:33:31.446Z",
   "latest": {
     "version": "0.2.1",
     "edition": "standard",
     "channel": "stable",
-    "releasedAt": "2026-12-18T09:31:54.812Z",
+    "releasedAt": "2026-12-18T09:33:31.447Z",
     "mandatory": false,
     "notes": [
-      "v0.2.0 更新内容",
-      "1. 列表搜索支持拼音全拼与首字母检索（如输入 tfz 快速找到天覆阵）",
-      "2. 代码保护升级：主进程字节码化+界面代码混淆，更安全",
-      "3. 更新面板精简：隐藏更新源，只显示当前版本与更新状态，启动自动检查",
-      "4. 修复更新面板当前版本号显示不出来的问题",
-      "5. 修复应用图标文字翻转的问题"
+      "v0.2.1 更新内容",
+      "1. 新增实用工具板块：日常速查表（活动排班/经脉/修炼/内丹/材料价格）、14个三方工具站收集、87条快捷键速查+五开优化建议",
+      "2. 攻略集新增：转服物品限制查询（限带/禁带/免费额度/打包核对）、18种积分兑换推荐、装备基础属性范围参考表+15组综合参考口径",
+      "3. 各列表均支持拼音检索"
     ],
     "layers": {
       "asar": {
@@ -24,8 +22,8 @@
           "https://cdn.jsdelivr.net/gh/githubjunming/xyq-toolbox-feed@main/feed/v2/stable/pkg/v0.2.1-asar.asar",
           "https://raw.githubusercontent.com/githubjunming/xyq-toolbox-feed/main/feed/v2/stable/pkg/v0.2.1-asar.asar"
         ],
-        "size": 4781927,
-        "sha256": "66db4affec4cae1c017ce825f0a9adde698d872d2e778dde2370c1f26a1d5fee"
+        "size": 4783643,
+        "sha256": "7090e399674a8a52a36f0b310391ddbbf28753543f1f3806fdf16893a8407ce4"
       }
     }
   },
