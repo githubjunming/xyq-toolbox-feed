@@ -1,29 +1,31 @@
 {
   "appId": "com.xinghe.xyqtoolbox2",
   "channel": "stable",
-  "updatedAt": "2026-12-18T09:33:31.446Z",
+  "updatedAt": "2026-12-22T10:32:41.101Z",
   "latest": {
-    "version": "0.2.1",
+    "version": "0.2.2",
     "edition": "standard",
     "channel": "stable",
-    "releasedAt": "2026-12-18T09:33:31.447Z",
+    "releasedAt": "2026-12-22T10:32:41.102Z",
     "mandatory": false,
     "notes": [
-      "v0.2.1 更新内容",
-      "1. 新增实用工具板块：日常速查表（活动排班/经脉/修炼/内丹/材料价格）、14个三方工具站收集、87条快捷键速查+五开优化建议",
-      "2. 攻略集新增：转服物品限制查询（限带/禁带/免费额度/打包核对）、18种积分兑换推荐、装备基础属性范围参考表+15组综合参考口径",
-      "3. 各列表均支持拼音检索"
+      "v0.2.2 更新内容",
+      "1. 跑环计算大升级：新增宠环积分门槛速查表（69~175级九档，交书铁核对积分是否达标）、37条宠环积分规则总览、时间服开服节奏参考（13阶段）、跑环成本参考表（23项，单价可自查填写）",
+      "2. 新增武器造型转换：三大族24组造型配对双向对照，附7条官方转换规则和18条常见问答（NPC入口/体力消耗/保留原始造型等）",
+      "3. 新增商会免税计算器：建店投入、柜台费、营业费、交易税与免税门槛一算就出，参数可自行输入，附6条口径备注",
+      "4. 新增收益记账本：74条常用物价参考+401条跑环产出池，支持关键字搜索，金价自动换算人民币显示",
+      "5. 修正记账本换算精度：金额较小时显示更多小数位，避免显示成0"
     ],
     "layers": {
       "asar": {
         "format": "asar",
         "urls": [
-          "https://githubjunming.github.io/xyq-toolbox-feed/feed/v2/stable/pkg/v0.2.1-asar.asar",
-          "https://cdn.jsdelivr.net/gh/githubjunming/xyq-toolbox-feed@main/feed/v2/stable/pkg/v0.2.1-asar.asar",
-          "https://raw.githubusercontent.com/githubjunming/xyq-toolbox-feed/main/feed/v2/stable/pkg/v0.2.1-asar.asar"
+          "https://githubjunming.github.io/xyq-toolbox-feed/feed/v2/stable/pkg/v0.2.2-asar.asar",
+          "https://cdn.jsdelivr.net/gh/githubjunming/xyq-toolbox-feed@main/feed/v2/stable/pkg/v0.2.2-asar.asar",
+          "https://raw.githubusercontent.com/githubjunming/xyq-toolbox-feed/main/feed/v2/stable/pkg/v0.2.2-asar.asar"
         ],
-        "size": 4783643,
-        "sha256": "7090e399674a8a52a36f0b310391ddbbf28753543f1f3806fdf16893a8407ce4"
+        "size": 4985447,
+        "sha256": "3869f9e7301f21b3b4f5d88458938e38c9400dd2928072209e96b7d761f15645"
       }
     }
   },
