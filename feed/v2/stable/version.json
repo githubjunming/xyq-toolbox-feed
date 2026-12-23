@@ -1,31 +1,33 @@
 {
   "appId": "com.xinghe.xyqtoolbox2",
   "channel": "stable",
-  "updatedAt": "2026-12-22T10:32:41.101Z",
+  "updatedAt": "2026-12-23T10:15:20.399Z",
   "latest": {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "edition": "standard",
     "channel": "stable",
-    "releasedAt": "2026-12-22T10:32:41.102Z",
+    "releasedAt": "2026-12-23T10:15:20.400Z",
     "mandatory": false,
     "notes": [
-      "v0.2.2 更新内容",
-      "1. 跑环计算大升级：新增宠环积分门槛速查表（69~175级九档，交书铁核对积分是否达标）、37条宠环积分规则总览、时间服开服节奏参考（13阶段）、跑环成本参考表（23项，单价可自查填写）",
-      "2. 新增武器造型转换：三大族24组造型配对双向对照，附7条官方转换规则和18条常见问答（NPC入口/体力消耗/保留原始造型等）",
-      "3. 新增商会免税计算器：建店投入、柜台费、营业费、交易税与免税门槛一算就出，参数可自行输入，附6条口径备注",
-      "4. 新增收益记账本：74条常用物价参考+401条跑环产出池，支持关键字搜索，金价自动换算人民币显示",
-      "5. 修正记账本换算精度：金额较小时显示更多小数位，避免显示成0"
+      "v0.2.3 更新内容",
+      "1. 资料库大扩容：新增孩子养育专区（18个结局条件/结局技能/8套养育路线/18门派拜师表/勘误校验，共75条）",
+      "2. 新增牧场专区：牧场产出表（40种动物）、牧场手册52条规则、78个称谓，共170条",
+      "3. 新增召唤兽资料专区：技能表199条+技能顺位/冲突/精通/无兽诀技能等共550条",
+      "4. 新增召唤兽心得专区：系统机制/通用心得/召唤兽专属/2026官方新增/测试服心得等共80条",
+      "5. 新增药品与家具：三药目录18种、定向炼药12条、门派秘方22条、家具配方38条",
+      "6. 新增跑环与人环任务链规则27条、传说地点出传说等级速查27条、变异召唤兽价值表57条",
+      "7. 全部资料支持关键字+拼音首字母搜索、分类筛选"
     ],
     "layers": {
       "asar": {
         "format": "asar",
         "urls": [
-          "https://githubjunming.github.io/xyq-toolbox-feed/feed/v2/stable/pkg/v0.2.2-asar.asar",
-          "https://cdn.jsdelivr.net/gh/githubjunming/xyq-toolbox-feed@main/feed/v2/stable/pkg/v0.2.2-asar.asar",
-          "https://raw.githubusercontent.com/githubjunming/xyq-toolbox-feed/main/feed/v2/stable/pkg/v0.2.2-asar.asar"
+          "https://githubjunming.github.io/xyq-toolbox-feed/feed/v2/stable/pkg/v0.2.3-asar.asar",
+          "https://cdn.jsdelivr.net/gh/githubjunming/xyq-toolbox-feed@main/feed/v2/stable/pkg/v0.2.3-asar.asar",
+          "https://raw.githubusercontent.com/githubjunming/xyq-toolbox-feed/main/feed/v2/stable/pkg/v0.2.3-asar.asar"
         ],
-        "size": 4985447,
-        "sha256": "3869f9e7301f21b3b4f5d88458938e38c9400dd2928072209e96b7d761f15645"
+        "size": 5623523,
+        "sha256": "e4b41ceb1546227cdf344fd213e04e976002f819bbe6c27792c0de211817b5bd"
       }
     }
   },
